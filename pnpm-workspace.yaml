@@ -1,5 +1,6 @@
 allowBuilds:
   better-sqlite3: false
+  core-js: false
   esbuild: true
   unrs-resolver: true
   yarn: false
